@@ -1,0 +1,4 @@
+patient_id,smoking_status,diabetes_text
+p1,"Smokes half a pack daily for 10 years","A1c 7.2%, meets criteria for diabetes"
+p2,"Quit 5 years ago, denies current smoking","A1c 5.6%, no diabetes"
+p3,"Never smoked","A1c 6.5%, prediabetes"

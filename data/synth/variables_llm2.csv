@@ -1,0 +1,5 @@
+variable,description,regex_hint,required
+age,Patient age in years,,True
+sex,Patient sex (M/F),,True
+smoking_status,Current smoking status (current/former/never),,False
+diabetes,Diabetes status derived from narrative (diabetes/no diabetes/prediabetes),,False

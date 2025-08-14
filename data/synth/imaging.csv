@@ -1,0 +1,4 @@
+patient_id,imaging_report
+p1,"Chest X-ray: No acute cardiopulmonary process."
+p2,"CT Head: Evidence of acute intracranial hemorrhage."
+p3,"MRI Brain: Findings consistent with chronic microvascular changes; no acute infarct."

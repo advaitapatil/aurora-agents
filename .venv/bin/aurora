@@ -1,0 +1,7 @@
+#!/Users/ap1803/Desktop/Personal_Research/BWH_NSAIL/med_student_vs_gpt/AURORA_cursor_dev/.venv/bin/python3
+import sys
+from aurora.cli import main
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(main())

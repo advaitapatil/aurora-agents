@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aurora-chart-review"
+version = "0.1.0"
+description = "AURORA: Agentic Unstructured Record Orchestration & Retrieval for Abstraction"
+authors = [{ name = "AURORA Team" }]
+requires-python = ">=3.9"
+readme = "README.md"
+
+[project.scripts]
+aurora = "aurora.cli:main"
+
+[tool.setuptools]
+packages = ["aurora", "aurora.agents", "aurora.providers", "aurora.orchestrator", "aurora.utils", "aurora.models"]

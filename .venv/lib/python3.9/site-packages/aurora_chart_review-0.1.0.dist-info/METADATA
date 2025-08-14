@@ -1,0 +1,59 @@
+Metadata-Version: 2.4
+Name: aurora-chart-review
+Version: 0.1.0
+Summary: AURORA: Agentic Unstructured Record Orchestration & Retrieval for Abstraction
+Author: AURORA Team
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+## AURORA: Agentic Unstructured Record Orchestration & Retrieval for Abstraction
+
+AURORA is an agentic AI system to automate clinical chart review with a hybrid pipeline (regex + LLM via Azure OpenAI).
+
+### Quickstart
+
+1. Create and activate a Python 3.10+ environment.
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Set environment variables (or create a `.env` file):
+
+- `AZURE_OPENAI_ENDPOINT`
+- `AZURE_OPENAI_API_KEY`
+- `AZURE_OPENAI_DEPLOYMENT_NAME` (chat)
+- `AZURE_OPENAI_API_VERSION` (e.g. 2024-02-15-preview)
+
+4. Run the CLI:
+
+```bash
+python -m aurora --help
+```
+
+### End-to-end run
+
+```bash
+aurora run \
+  --data-dir /path/to/data \
+  --variables-csv /path/to/variables.csv \
+  --output-dir ./outputs \
+  --id-column patient_id
+```
+
+### Inputs
+
+- `data-dir`: root folder containing CSV files and unstructured text.
+- `variables-csv`: CSV with columns: `variable`, `description` (optional), `regex_hint` (optional), `required` (optional bool).
+- `id-column`: subject identifier to join across files. If omitted, AURORA attempts to infer.
+
+### Outputs
+
+- `chart_review.csv`: Completed abstraction for all requested variables.
+- `performance.json`: Percentage completed via regex vs LLM, and coverage stats.
+
+### Notes
+
+- If Azure env vars aren't set, AURORA runs regex-only and heuristics; LLM steps are skipped gracefully.
+- This is a reference scaffold; extend agents for domain-specific logic and data models.

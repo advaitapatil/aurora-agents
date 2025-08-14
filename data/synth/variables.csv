@@ -1,0 +1,3 @@
+variable,description,regex_hint,required
+age,Patient age in years,,True
+sex,Patient sex (M/F),,True
